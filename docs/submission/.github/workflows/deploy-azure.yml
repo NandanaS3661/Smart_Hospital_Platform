@@ -1,0 +1,56 @@
+name: Azure foundation and image publish
+on:
+  workflow_dispatch:
+    inputs:
+      location:
+        description: Azure region
+        required: true
+        default: centralindia
+      environment:
+        description: Environment suffix
+        required: true
+        default: dev
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  deploy-foundation-and-build:
+    runs-on: ubuntu-latest
+    environment: azure-training
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Deploy Azure foundation
+        env:
+          PG_ADMIN: ${{ vars.POSTGRES_ADMIN_LOGIN }}
+          PG_PASSWORD: ${{ secrets.POSTGRES_ADMIN_PASSWORD }}
+          LOCATION: ${{ inputs.location }}
+          ENVIRONMENT: ${{ inputs.environment }}
+          PUBLIC_API_BASE_URL: ${{ vars.PUBLIC_API_BASE_URL }}
+        run: |
+          az deployment sub create \
+            --name "smarthospital-${GITHUB_SHA::8}" \
+            --location "$LOCATION" \
+            --template-file infra/azure/main.bicep \
+            --parameters location="$LOCATION" environment="$ENVIRONMENT" \
+              postgresAdminLogin="$PG_ADMIN" postgresAdminPassword="$PG_PASSWORD"
+      - name: Resolve registry and build images
+        env:
+          LOCATION: ${{ inputs.location }}
+          ENVIRONMENT: ${{ inputs.environment }}
+          PUBLIC_API_BASE_URL: ${{ vars.PUBLIC_API_BASE_URL }}
+        run: |
+          RG="rg-smarthosp-${ENVIRONMENT}"
+          ACR=$(az acr list -g "$RG" --query '[0].name' -o tsv)
+          test -n "$ACR"
+          test -n "$PUBLIC_API_BASE_URL"
+          az acr build --registry "$ACR" --image smart-hospital-api:${GITHUB_SHA} ./backend
+          az acr build --registry "$ACR" --image smart-hospital-web:${GITHUB_SHA} --build-arg VITE_API_BASE_URL="$PUBLIC_API_BASE_URL" ./frontend
+          echo "ACR_NAME=$ACR" >> "$GITHUB_ENV"
+      - name: Publish deployment metadata
+        run: |
+          echo "Built images in $ACR_NAME tagged ${GITHUB_SHA}. Container Apps rollout is a separate gated deployment step and is not implied by this workflow."

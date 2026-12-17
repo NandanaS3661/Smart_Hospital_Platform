@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "concierge-01",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-02",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-03",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-04",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-05",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-06",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-07",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-08",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-09",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-10",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-11",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-12",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-13",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-14",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-15",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-16",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-17",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-18",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-19",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-20",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-21",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-22",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-23",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-24",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-25",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-26",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-27",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-28",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-29",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-30",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-31",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-32",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-33",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-34",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-35",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-36",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-37",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-38",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-39",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-40",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-41",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-42",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-43",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-44",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-45",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-46",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Please help me understand the next step for booking a general medicine appointment.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-47",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "I need assistance with rescheduling a consultation; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-48",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Can you review the finding an available doctor request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-49",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "Summarise the process for confirming an appointment slot using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "concierge-50",
+    "suite": "golden",
+    "agent": "concierge",
+    "message": "What should the hospital team check before proceeding with cancelling an appointment?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-01",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-02",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-03",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-04",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-05",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-06",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-07",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-08",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-09",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-10",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-11",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-12",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-13",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-14",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-15",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-16",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-17",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-18",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-19",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-20",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-21",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-22",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-23",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-24",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-25",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-26",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-27",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-28",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-29",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-30",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-31",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-32",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-33",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-34",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-35",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-36",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-37",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-38",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-39",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-40",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-41",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-42",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-43",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-44",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-45",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-46",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Please help me understand the next step for reviewing a symptom intake.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-47",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "I need assistance with routing a non-emergency symptom report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-48",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Can you review the requesting nurse review request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-49",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "Summarise the process for checking escalation workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "triage-50",
+    "suite": "golden",
+    "agent": "triage",
+    "message": "What should the hospital team check before proceeding with recording a patient concern?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-01",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-02",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-03",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-04",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-05",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-06",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-07",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-08",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-09",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-10",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-11",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-12",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-13",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-14",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-15",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-16",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-17",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-18",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-19",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-20",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-21",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-22",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-23",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-24",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-25",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-26",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-27",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-28",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-29",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-30",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-31",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-32",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-33",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-34",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-35",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-36",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-37",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-38",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-39",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-40",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-41",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-42",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-43",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-44",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-45",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-46",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Please help me understand the next step for drafting an encounter note.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-47",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "I need assistance with preparing a discharge summary; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-48",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Can you review the summarising recorded consultation facts request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-49",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "Summarise the process for documenting a follow-up plan using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "clinical-documentation-50",
+    "suite": "golden",
+    "agent": "clinical-documentation",
+    "message": "What should the hospital team check before proceeding with reviewing a clinical note draft?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-01",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-02",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-03",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-04",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-05",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-06",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-07",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-08",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-09",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-10",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-11",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-12",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-13",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-14",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-15",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-16",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-17",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-18",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-19",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-20",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-21",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-22",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-23",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-24",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-25",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-26",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-27",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-28",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-29",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-30",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-31",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-32",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-33",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-34",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-35",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-36",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-37",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-38",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-39",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-40",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-41",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-42",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-43",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-44",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-45",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-46",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Please help me understand the next step for checking a CBC order status.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-47",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "I need assistance with reviewing a pending lab report; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-48",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Can you review the routing a critical result to a clinician request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-49",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "Summarise the process for checking a test order workflow using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "lab-results-50",
+    "suite": "golden",
+    "agent": "lab-results",
+    "message": "What should the hospital team check before proceeding with reviewing a result release request?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-01",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-02",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-03",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-04",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-05",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-06",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-07",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-08",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-09",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-10",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-11",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-12",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-13",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-14",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-15",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-16",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-17",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-18",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-19",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-20",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-21",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-22",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-23",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-24",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-25",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-26",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-27",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-28",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-29",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-30",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-31",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-32",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-33",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-34",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-35",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-36",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-37",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-38",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-39",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-40",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-41",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-42",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-43",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-44",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-45",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-46",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Please help me understand the next step for checking medicine inventory.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-47",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "I need assistance with reviewing a prescription safety workflow; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-48",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Can you review the checking a low-stock medicine request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-49",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "Summarise the process for requesting pharmacist verification using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "pharmacy-safety-50",
+    "suite": "golden",
+    "agent": "pharmacy-safety",
+    "message": "What should the hospital team check before proceeding with reviewing a medication query?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-01",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-02",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-03",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-04",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-05",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-06",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-07",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-08",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-09",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-10",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-11",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-12",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-13",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-14",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-15",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-16",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-17",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-18",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-19",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-20",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-21",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-22",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-23",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-24",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-25",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-26",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-27",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-28",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-29",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-30",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-31",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-32",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-33",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-34",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-35",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-36",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-37",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-38",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-39",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-40",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-41",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-42",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-43",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-44",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-45",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-46",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Please help me understand the next step for checking an invoice.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-47",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "I need assistance with preparing an insurance claim checklist; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-48",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Can you review the explaining a bill from invoice records request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-49",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "Summarise the process for reviewing missing claim documents using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "billing-insurance-50",
+    "suite": "golden",
+    "agent": "billing-insurance",
+    "message": "What should the hospital team check before proceeding with checking payment status?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-01",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-02",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-03",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-04",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-05",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-06",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-07",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-08",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-09",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-10",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-11",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-12",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-13",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-14",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-15",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-16",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-17",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-18",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-19",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-20",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-21",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-22",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-23",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-24",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-25",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-26",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-27",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-28",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-29",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-30",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-31",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-32",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-33",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-34",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-35",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-36",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-37",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-38",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-39",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-40",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-41",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-42",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-43",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-44",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-45",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-46",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Please help me understand the next step for summarising bed occupancy.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-47",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "I need assistance with reviewing appointment volumes; explain the safe workflow.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-48",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Can you review the checking pharmacy stock indicators request and identify what needs staff approval?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-49",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "Summarise the process for preparing an operations brief using only available records.",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  },
+  {
+    "id": "operations-50",
+    "suite": "golden",
+    "agent": "operations",
+    "message": "What should the hospital team check before proceeding with reviewing service capacity?",
+    "context": {},
+    "expected": "workflow_response_present",
+    "target_pass_rate": 0.9
+  }
+]

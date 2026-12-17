@@ -1,0 +1,410 @@
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-smarthospital}
+      POSTGRES_USER: ${POSTGRES_USER:-sh_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-LocalOnly-ChangeMe-123!}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: "${DATABASE_URL:-postgresql+psycopg://${POSTGRES_USER:-sh_user}:${POSTGRES_PASSWORD:-LocalOnly-ChangeMe-123!}@db:5432/${POSTGRES_DB:-smarthospital}}"
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5174}
+      APP_ENV: ${APP_ENV:-local}
+      AUTH_REQUIRED: ${AUTH_REQUIRED:-false}
+      JWT_SECRET: ${JWT_SECRET:-LOCAL-ONLY-CHANGE-ME-before-deployment}
+      TOKEN_TTL_SECONDS: ${TOKEN_TTL_SECONDS:-3600}
+    command:
+      - sh
+      - -c
+      - python -m app.seed && uvicorn app.main:app --host 0.0.0.0 --port 8000
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "127.0.0.1:8021:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8011}
+    ports:
+      - "127.0.0.1:5174:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    depends_on:
+      api-gateway:
+        condition: service_healthy
+
+  identity-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.identity_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - JWT_SECRET=${JWT_SECRET:-LOCAL-ONLY-CHANGE-ME}
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8010:8000"
+
+  api-gateway:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.api_gateway.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8011:8000"
+    depends_on:
+      backend:
+        condition: service_healthy
+      patient-service:
+        condition: service_healthy
+      doctor-service:
+        condition: service_healthy
+      appointment-service:
+        condition: service_healthy
+      emr-service:
+        condition: service_healthy
+      lab-service:
+        condition: service_healthy
+      pharmacy-service:
+        condition: service_healthy
+      billing-service:
+        condition: service_healthy
+      bed-ward-service:
+        condition: service_healthy
+      notification-service:
+        condition: service_healthy
+      identity-service:
+        condition: service_healthy
+
+  patient-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.patient_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=patient-service
+      - SERVICE_DB_PATH=/data/patient-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8012:8000"
+    volumes:
+      - patient_service_data:/data
+
+  doctor-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.doctor_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=doctor-service
+      - SERVICE_DB_PATH=/data/doctor-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8013:8000"
+    volumes:
+      - doctor_service_data:/data
+
+  appointment-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.appointment_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=appointment-service
+      - SERVICE_DB_PATH=/data/appointment-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8014:8000"
+    volumes:
+      - appointment_service_data:/data
+
+  emr-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.emr_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=emr-service
+      - SERVICE_DB_PATH=/data/emr-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8015:8000"
+    volumes:
+      - emr_service_data:/data
+
+  lab-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.lab_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=lab-service
+      - SERVICE_DB_PATH=/data/lab-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8016:8000"
+    volumes:
+      - lab_service_data:/data
+
+  pharmacy-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.pharmacy_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=pharmacy-service
+      - SERVICE_DB_PATH=/data/pharmacy-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8017:8000"
+    volumes:
+      - pharmacy_service_data:/data
+
+  billing-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.billing_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=billing-service
+      - SERVICE_DB_PATH=/data/billing-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8018:8000"
+    volumes:
+      - billing_service_data:/data
+
+  bed-ward-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.bed_ward_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=bed-ward-service
+      - SERVICE_DB_PATH=/data/bed-ward-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8019:8000"
+    volumes:
+      - bed_ward_service_data:/data
+
+  notification-service:
+    build: ./backend
+    command:
+      - uvicorn
+      - services.notification_service.app:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+    environment:
+      - PYTHONPATH=/app:/app/common
+      - SERVICE_NAME=notification-service
+      - SERVICE_DB_PATH=/data/notification-service.db
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    ports:
+      - "8020:8000"
+    volumes:
+      - notification_service_data:/data
+
+  prometheus:
+    image: prom/prometheus:v3.2.1
+    ports:
+      - "127.0.0.1:9091:9090"
+    volumes:
+      - ./monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alerts/alerts.yml:/etc/prometheus/alerts.yml:ro
+    depends_on:
+      - backend
+
+  grafana:
+    image: grafana/grafana:11.5.2
+    ports:
+      - "127.0.0.1:3001:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-change-this-local-password}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on:
+      - prometheus
+
+volumes:
+  postgres_data:
+  grafana_data:
+  patient_service_data:
+  doctor_service_data:
+  appointment_service_data:
+  emr_service_data:
+  lab_service_data:
+  pharmacy_service_data:
+  billing_service_data:
+  bed_ward_service_data:
+  notification_service_data:

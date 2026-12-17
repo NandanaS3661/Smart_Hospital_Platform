@@ -1,0 +1,32 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r backend/requirements.txt pyyaml
+      - name: Backend tests
+        run: cd backend && PYTHONPATH=.:common pytest -q
+      - name: Agent golden-task response smoke evaluation
+        run: python tests/agent-evaluation/run_evaluation.py
+      - name: Validate Compose YAML
+        run: python -c "import yaml; d=yaml.safe_load(open('docker-compose.yml')); assert len(d['services']) >= 16"
+      - name: Export OpenAPI contracts
+        run: python scripts/export_openapi.py
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: cd frontend && npm install
+      - run: cd frontend && npm run build

@@ -1,0 +1,1 @@
+# Doctor Service\n\nImplementation scaffold. Add working code, tests and documentation here; this folder is not yet a completed component.\n

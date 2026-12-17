@@ -1,0 +1,10 @@
+{
+  "suite": "golden_tasks",
+  "total": 350,
+  "passed": 350,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "target": 0.9,
+  "target_met": true,
+  "failures": []
+}

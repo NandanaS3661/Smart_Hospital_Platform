@@ -1,0 +1,35 @@
+groups:
+  - name: smart-hospital-demo
+    rules:
+      - alert: SmartHospitalApiDown
+        expr: up{job="smart-hospital-api"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: Smart Hospital API scrape target is down
+          description: Check backend container health and logs.
+      - alert: SmartHospitalMicroserviceDown
+        expr: up{job="microservices"} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: A Smart Hospital microservice is not reachable
+          description: Check the affected service container health and logs.
+      - alert: SmartHospitalHighServerErrorRate
+        expr: sum(rate(hospital_service_requests_total{status=~"5.."}[5m])) / clamp_min(sum(rate(hospital_service_requests_total[5m])), 0.001) > 0.05
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: Service 5xx rate is above 5 percent
+          description: Inspect recent service logs and dependencies.
+      - alert: SmartHospitalHighApiLatency
+        expr: histogram_quantile(0.95, sum by (le) (rate(hospital_service_request_duration_seconds_bucket{service="api-gateway"}[5m]))) > 0.8
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: API gateway p95 latency is above 800ms
+          description: Inspect gateway and downstream service latency.

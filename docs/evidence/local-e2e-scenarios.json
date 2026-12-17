@@ -1,0 +1,27 @@
+[
+  {
+    "scenario": "E2E-1 concierge booking/check-in",
+    "status": "passed",
+    "detail": "Patient registered, appointment booked, checked in, PatientCheckedIn event present."
+  },
+  {
+    "scenario": "E2E-2 consultation-support/prescription/pharmacy/billing slice",
+    "status": "passed",
+    "detail": "Prescription approval gate and stock decrement passed; invoice claim pre-check returned missing documents."
+  },
+  {
+    "scenario": "E2E-3 critical lab escalation",
+    "status": "passed",
+    "detail": "Critical lab result generated outbox event and human approval item."
+  },
+  {
+    "scenario": "E2E-4 discharge/bed release/invoice/claim slice",
+    "status": "passed",
+    "detail": "Bed admission/discharge event and complete claim document pre-check passed."
+  },
+  {
+    "scenario": "E2E-5 surge/fault-injection/recovery",
+    "status": "not_run",
+    "detail": "Requires Docker Compose runtime, load generator and controlled service fault injection."
+  }
+]

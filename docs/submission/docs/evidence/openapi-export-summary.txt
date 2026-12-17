@@ -1,0 +1,12 @@
+core-api 41 paths
+identity-service 5 paths
+api-gateway 3 paths
+patient-service 6 paths
+doctor-service 6 paths
+appointment-service 6 paths
+emr-service 6 paths
+lab-service 6 paths
+pharmacy-service 6 paths
+billing-service 6 paths
+bed-ward-service 6 paths
+notification-service 6 paths

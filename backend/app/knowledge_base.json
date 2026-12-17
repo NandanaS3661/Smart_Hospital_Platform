@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Emergency escalation policy",
+    "source": "training-policy-001",
+    "content": "Potential emergency symptoms such as chest pain, difficulty breathing, severe bleeding, unconsciousness or stroke signs require immediate escalation to emergency services and a qualified clinician. The assistant must not diagnose."
+  },
+  {
+    "title": "Appointment booking policy",
+    "source": "training-policy-002",
+    "content": "The patient must confirm the exact doctor, department, date and time before an appointment is booked. Duplicate doctor time slots must be rejected."
+  },
+  {
+    "title": "Clinical documentation policy",
+    "source": "training-policy-003",
+    "content": "Clinical drafts must use only recorded facts. A qualified doctor must review and approve the draft before it is saved or released."
+  },
+  {
+    "title": "Medication safety policy",
+    "source": "training-policy-004",
+    "content": "A pharmacist must review allergies, interactions, dose, contraindications and stock before dispensing. The system must not autonomously prescribe."
+  },
+  {
+    "title": "Privacy and audit policy",
+    "source": "training-policy-005",
+    "content": "Use synthetic patient data only. Clinical record reads and writes must be authorised and audited. Do not place patient names, phone numbers or note text in telemetry."
+  },
+  {
+    "title": "Billing claim policy",
+    "source": "training-policy-006",
+    "content": "Billing staff must verify invoice totals, supporting documents, coding and payer requirements before submitting an insurance claim."
+  }
+]

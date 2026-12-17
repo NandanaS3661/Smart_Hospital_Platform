@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/smart-hospital/events/PatientAdmitted.v1.json",
+  "title": "PatientAdmitted",
+  "type": "object",
+  "required": ["event_id", "event_type", "occurred_at", "aggregate_id", "data"],
+  "properties": {
+    "event_id": {"type": "string", "format": "uuid"},
+    "event_type": {"const": "PatientAdmitted"},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "aggregate_id": {"type": "string"},
+    "traceparent": {"type": "string"},
+    "data": {
+      "type": "object",
+      "required": ["patient_id", "bed_id"],
+      "properties": {"patient_id": {"type": "integer"}, "bed_id": {"type": "integer"}},
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

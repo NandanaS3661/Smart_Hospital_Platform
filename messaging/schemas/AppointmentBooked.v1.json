@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/smart-hospital/events/AppointmentBooked.v1.json",
+  "title": "AppointmentBooked",
+  "type": "object",
+  "required": ["event_id", "event_type", "occurred_at", "aggregate_id", "data"],
+  "properties": {
+    "event_id": {"type": "string", "format": "uuid"},
+    "event_type": {"const": "AppointmentBooked"},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "aggregate_id": {"type": "string"},
+    "traceparent": {"type": "string"},
+    "data": {
+      "type": "object",
+      "required": ["appointment_id", "patient_id", "doctor_name", "slot"],
+      "properties": {
+        "appointment_id": {"type": "integer"},
+        "patient_id": {"type": "integer"},
+        "doctor_name": {"type": "string"},
+        "slot": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
